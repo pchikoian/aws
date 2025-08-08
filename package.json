@@ -1,0 +1,12 @@
+{
+  "name": "ec2-auto-shutdown-lambda",
+  "version": "1.0.0",
+  "description": "Lambda function to automatically check and stop running EC2 instances",
+  "main": "index.js",
+  "dependencies": {
+    "@aws-sdk/client-ec2": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=18.x"
+  }
+}
